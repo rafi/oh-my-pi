@@ -4,7 +4,7 @@
 
 ### Fixed
 
-- Fixed terminal prompt navigation (OSC 133) losing every earlier prompt after a display reset: Alt+L, Ctrl+T, Ctrl+Shift+O, a theme change or compaction cleared the scrollback and wrote it back without the prompt marks
+- Fixed terminal prompt navigation (OSC 133) losing every earlier prompt after a display reset: Alt+L, Ctrl+T, Ctrl+Shift+O, a theme change or compaction cleared the scrollback and wrote it back without the prompt marks ([#21752](https://github.com/can1357/oh-my-pi/pull/21752) by [@rafi](https://github.com/rafi))
 - Fixed a background job or subagent's status chip appearing inside longer words in replies (a job named `run` chipped "running"), and inside code, paths and links
 
 ## [19.4.4] - 2026-12-04
