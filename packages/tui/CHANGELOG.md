@@ -4,7 +4,7 @@
 
 ### Fixed
 
-- Fixed history replays writing prompt rows without their OSC 133 marks, so terminal prompt navigation lost every prompt from before a display reset. VS Code keeps its old behavior, because it keeps the commands of erased marks ([#21752](https://github.com/can1357/oh-my-pi/pull/21752) by [@rafi](https://github.com/rafi))
+- Fixed prompts replayed after a scrollback clear losing their OSC 133 marks, except in VS Code ([#21752](https://github.com/can1357/oh-my-pi/pull/21752) by [@rafi](https://github.com/rafi))
 
 ## [19.4.4] - 2026-12-04
 
